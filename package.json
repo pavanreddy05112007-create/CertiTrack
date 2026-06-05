@@ -1,0 +1,14 @@
+{
+  "name": "certitrack-monorepo",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "backend-install": "npm install --prefix backend",
+    "frontend-install": "npm install --prefix frontend",
+    "install-all": "npm run backend-install && npm run frontend-install",
+    "frontend-build": "npm run build --prefix frontend"
+  }
+}
